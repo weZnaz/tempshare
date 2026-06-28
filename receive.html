@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📥 Receive - TempShare</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>📥 Receive</h1>
+        </header>
+
+        <div class="receive-form" id="receiveForm">
+            <div class="form-group">
+                <label for="codeInput">Enter Share Code</label>
+                <input type="text" id="codeInput" maxlength="6" placeholder="e.g., X7K9M2" autocomplete="off" />
+                <button class="primary-btn" id="fetchBtn">🔍 Fetch Share</button>
+            </div>
+        </div>
+
+        <div id="contentContainer" style="display: none;">
+            <div class="received-content">
+                <div class="content-header">
+                    <h2>📨 Content Received!</h2>
+                    <p class="expiry-warning">⚠️ This will self-destruct when you close this tab</p>
+                </div>
+
+                <div class="image-container" id="imageContainer">
+                    <img id="receivedImage" alt="Shared image" />
+                </div>
+
+                <div class="text-container" id="textContainer">
+                    <p id="receivedText"></p>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="download-btn" id="downloadBtn">💾 Download Image</button>
+                    <button class="copy-text-btn" id="copyTextBtn">📋 Copy Text</button>
+                </div>
+
+                <div class="debug-info" id="debugInfo" style="display: none;"></div>
+            </div>
+        </div>
+
+        <div id="errorContainer" style="display: none;">
+            <div class="error-box">
+                <h3>❌ Invalid or Expired Code</h3>
+                <p>The code you entered may have expired or been used already.</p>
+                <button class="secondary-btn" id="retryBtn">🔄 Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/receive.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📦 TempShare - Share instantly. Disappear.</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📦 TempShare</h1>
+            <p class="tagline">Share instantly. Disappear automatically.</p>
+        </header>
+
+        <div class="home-grid">
+            <div class="card" id="createCard">
+                <div class="icon">📤</div>
+                <h2>Share</h2>
+                <p>Upload an image &amp; text to share</p>
+                <button onclick="window.location.href='share.html'">Create Share →</button>
+            </div>
+
+            <div class="card" id="receiveCard">
+                <div class="icon">📥</div>
+                <h2>Receive</h2>
+                <p>Enter a code to view shared content</p>
+                <button onclick="window.location.href='receive.html'">Receive →</button>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <span>🔒</span>
+                <p>No sign-ups required</p>
+            </div>
+            <div class="feature">
+                <span>⚡</span>
+                <p>Instant transfer</p>
+            </div>
+            <div class="feature">
+                <span>💨</span>
+                <p>Auto-deletes after viewing</p>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <span id="status">🟢 Ready</span>
+            <span id="serverStatus">Checking server...</span>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script>
+        // Check if backend is running
+        checkServerHealth();
+    </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📤 Share - TempShare</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1>📤 Share</h1>
+        </header>
+
+        <div class="share-form">
+            <div class="drop-zone" id="dropZone">
+                <p>📸 Drag &amp; drop an image here</p>
+                <p class="sub-text">or click to browse</p>
+                <input type="file" id="imageInput" accept="image/*" />
+            </div>
+
+            <div class="preview-container" id="previewContainer" style="display: none;">
+                <img id="imagePreview" alt="Preview" />
+                <button class="remove-btn" id="removeImageBtn">✕ Remove</button>
+            </div>
+
+            <div class="form-group">
+                <label for="textInput">Your Message (optional)</label>
+                <textarea id="textInput" rows="3" placeholder="Type something..."></textarea>
+                <span class="char-count" id="charCount">0 / 1000</span>
+            </div>
+
+            <button class="primary-btn" id="generateBtn" disabled>
+                🔒 Generate Share Code
+            </button>
+
+            <div id="codeResult" style="display: none;">
+                <div class="code-box">
+                    <h3>Your Share Code:</h3>
+                    <div class="code-display" id="codeDisplay">XXXXXX</div>
+                    <button class="copy-btn" id="copyCodeBtn">📋 Copy</button>
+                    <p class="code-info">
+                        ⏱️ Expires in <span id="timerDisplay">5:00</span>
+                        <br />
+                        🔄 One-time use only
+                    </p>
+                </div>
+                <button class="secondary-btn" id="newShareBtn">📤 Create Another Share</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/share.js"></script>
+</body>
+</html>
